@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form>
+        <label for="employee">Employee Name:</label>
+        <input type="text" placeholder="Enter employee name" id="employee" name="employee" required><br><br>
+
+        <label for="email">E-mail:</label>
+        <input type="email" placeholder="Enter e-mail" id="email" name="email" required><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" placeholder="Enter password" id="password" name="password" minlength="6" maxlength="10" required><br><br>
+
+        <label for="address">Address: </label>
+        <textarea placeholder="Enter Your Address" id="address" name="address" required></textarea><br><br>
+
+        <label for="hobby">Hobby:</label>
+        <input type="checkbox" id="hobby1" name="hobby" value="reading">Reading
+        <input type="checkbox" id="hobby2" name="hobby" value="traveling">Traveling
+        <input type="checkbox" id="hobby3" name="hobby" value="gaming">Gaming<br><br>
+
+        <label for="gender">Gender: </label>
+        <input type="radio" id="gender" name="gender" value="male">Male
+        <input type="radio" id="gender" name="gender" value="female">Female<br><br>
+
+        <label for="city">City:</label>
+        <select id="city" name="city">
+            <option value="valsad">Valsad</option>
+            <option value="billimora">Billimora</option>
+            <option value="navsari">Navsari</option>
+            <option value="vapi">Vapi</option>
+        </select><br><br>
+
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+            <option value="canada">Canada</option>
+        </select><br><br>
+
+        <label for="state">State:</label>
+        <select id="state" name="state">
+            <option value="gujrat">Gujrat</option>
+            <option value="maharastra">Maharastra</option>
+            <option value="rajasthan">Rajasthan</option>
+            <option value="delhi">Delhi</option>
+            <option value="panjab">Panjab</option>
+        </select><br><br>
+
+        <label for="pin">PinCode:</label>
+        <input type="text" placeholder="Enter pincode" id="pin" name="pin" maxlength="6" required><br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" pattern="[789][0-9]{9}" placeholder="Enter 10-digit mobile number" maxlength="10" required><br><br>
+
+        <label for="image">Upload image</label>
+        <input type="file" id="image" name="image"required><br><br>
+
+        <input type="submit" value="Register">
+    
+</body>
+</html>

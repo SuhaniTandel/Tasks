@@ -1,0 +1,50 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+table, th, td {
+    border: 1px solid black;
+    
+}
+table{
+    background-image: url(/flower.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.blue{
+    color: darkblue;
+}
+
+.pink{
+    color: lightsalmon;
+}
+
+.red{
+    color: red;
+}
+
+.brown{
+    color: brown;
+}
+
+.orange{
+    color: orangered;
+}
+
+.yellow{
+    color: goldenrod;
+}
+
+.lunch{
+    color: black;
+    writing-mode: vertical-lr;
+    text-orientation: upright;
+}
+
+.lightgreen{
+    color: lawngreen;
+}
